@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration - Lemon</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="reg-page">
+    <input type="checkbox" id="theme-toggle" style="display:none;">
+    <div class="reg-container">
+        <div class="reg-card">
+            <div class="logo" style="margin-bottom: 25px; font-weight: 800; font-size: 24px;">LEMON</div>
+            <h2>Create Account</h2>
+            <p class="reg-subtitle">Join us today to build your enterprise site.</p>
+            <form class="reg-form">
+                <div class="input-group"><label>Full Name</label><input type="text" placeholder="Your name" required>
+                </div>
+                <div class="input-group"><label>Email</label><input type="email" placeholder="Email address" required>
+                </div>
+                <div class="input-group"><label>Password</label><input type="password" placeholder="Password" required>
+                </div>
+                <button type="submit" class="btn-reg-submit">Get Started</button>
+            </form>
+            <div class="reg-footer">
+                <p>Already have an account? <a href="#">Log in</a></p>
+                <div style="margin-top: 20px;"><a href="index.html" class="back-link">← Back to Home</a></div>
+            </div>
+        </div>
+    </div>
+    <script>
+        if (localStorage.getItem('theme') === 'dark') document.getElementById('theme-toggle').checked = true;
+    </script>
+</body>
+
+</html>
